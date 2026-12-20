@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2e1766">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Blefando">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icone-180.png">
+<title>Quem Tá Blefando?</title>
+<style>
+:root{--texto:#fff;--fraco:#cfc3ee;--ouro:#ffd45c;--coral:#ff5d73;--tinta:#2b1a55}
+*{box-sizing:border-box}
+html{background:#24124d}
+body{margin:0;min-height:100vh;color:var(--texto);font:17px/1.45 ui-rounded,"SF Pro Rounded",system-ui,sans-serif;-webkit-user-select:none;user-select:none;
+background:radial-gradient(circle at 15% 0,#8a3ffc 0,transparent 45%),radial-gradient(circle at 100% 30%,#d6367f 0,transparent 40%),linear-gradient(#2e1766,#1b0e3b) fixed}
+main{max-width:440px;margin:auto;padding:calc(20px + env(safe-area-inset-top)) 18px calc(30px + env(safe-area-inset-bottom));text-align:center;animation:entra .35s ease}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){main{animation:none}}
+h1{font-size:2.4rem;line-height:1.05;margin:.25em 0;font-weight:900;color:var(--ouro);text-shadow:0 4px 0 rgba(0,0,0,.25)}h2{margin:.3em 0;font-size:1.7rem}p{color:var(--fraco)}
+.mascara{width:112px;display:block;margin:0 auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.c{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:18px;margin:14px 0;text-align:left}
+.c h3{margin:0 0 12px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
+button,input,select,textarea{font:inherit;border:0;border-radius:16px;padding:12px 14px}
+button{background:rgba(255,255,255,.13);color:#fff;cursor:pointer;touch-action:manipulation;font-weight:600}
+button:active{transform:scale(.96)}
+button.on{background:var(--ouro);color:var(--tinta);font-weight:800;box-shadow:0 4px 0 #c99a1e}
+button.go{display:block;width:100%;background:linear-gradient(90deg,#ff5d73,#ff8a4c);font-weight:900;font-size:1.2rem;margin:16px 0;padding:18px;border-radius:999px;box-shadow:0 6px 0 #b83257}
+button:disabled{opacity:.4}
+input,select,textarea{width:100%;background:#fff;color:var(--tinta)}
+input,textarea{-webkit-user-select:text;user-select:text}
+.l{display:flex;flex-wrap:wrap;gap:10px}.r{display:flex;gap:8px;margin-bottom:9px;align-items:center}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.cats button{text-align:left}
+.secreto{min-height:290px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#fff;color:var(--tinta);border-radius:32px;padding:26px;margin:20px 0;border:8px solid var(--ouro);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.secreto p{color:#6b5b95}.secreto .mascara{width:140px}.palavra{font-size:2.4rem;font-weight:900;line-height:1.1}
+.relogio{width:220px;height:220px;margin:24px auto;border-radius:50%;border:12px solid var(--ouro);display:flex;align-items:center;justify-content:center;font-size:3.6rem;font-weight:900;font-variant-numeric:tabular-nums}
+label{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:12px 0}label input{width:auto;transform:scale(1.4)}
+</style>
+</head>
+<body>
+<main id="tela"></main>
+<script src="palavras.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>
