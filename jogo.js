@@ -74,7 +74,7 @@ function passa(i) {
 }
 
 function conversa() {
-  tela(`<h2>Hora das dicas</h2><p><b>${esc(r.primeiro)}</b> começa. Cada um fala uma palavra ligada ao segredo, depois conversem.</p>
+  tela(`<h2>Hora das dicas</h2><div class="comeca"><span>Quem começa é</span><strong>${esc(r.primeiro)}</strong></div><p>Cada um fala uma palavra ligada ao segredo, depois conversem.</p>
   ${s.min ? '<div class="relogio" id="t"></div>' : ''}<button class="go" id="votar">Votar</button>`);
   on('#votar', () => vota());
   if (!s.min) return;
